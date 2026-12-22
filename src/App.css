@@ -147,3 +147,61 @@
 .sales-line-chart{width:100%;height:auto;overflow:visible;margin-top:18px}
 @media(max-width:640px){.earnings-filter{align-items:stretch;flex-direction:column;gap:15px}.receipt-actions{justify-content:flex-start}}
 .nav-item.active{background:#b5122b!important}.avatar{background:#ffe7e9!important;color:#a30e24!important}.product-dot{background:#fff0f1!important;color:#b5122b!important}.catalog-card-clickable:focus-visible{outline-color:#b5122b!important}.outline-button:hover{border-color:#b5122b!important;color:#b5122b!important}.toolbar input:focus{border-color:#b5122b!important}.show-password,.text-button,.catalog-detail-link{color:#b5122b!important}.login-right form input:focus{border-color:#b5122b!important;box-shadow:0 0 0 3px #b5122b14!important}.login-left .brand-icon{background:#fff!important;color:#b5122b!important}
+
+/* RichGirl POS revision: horizontal status tabs, sales detail and cash */
+.order-status-tabs{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;width:100%;padding:4px 0 10px;margin:8px 0 14px}
+.order-status-tabs button{flex:0 0 auto;border:1px solid #e5e7eb;background:#fff;color:#555;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer;white-space:nowrap}
+.order-status-tabs button.active{background:#9f1239;color:#fff;border-color:#9f1239}
+.order-status-tabs button span{display:inline-flex;margin-left:5px;padding:2px 7px;border-radius:20px;background:#f3f4f6;color:#444;font-size:11px}
+.order-status-tabs button.active span{background:#fff;color:#9f1239}
+.detail-product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding:16px}
+.detail-product-card{display:flex;gap:12px;align-items:center;border:1px solid #eee;border-radius:12px;padding:12px;min-width:0}
+.detail-product-card img,.detail-product-placeholder{width:68px;height:68px;object-fit:cover;border-radius:9px;background:#f3f4f6;flex:0 0 68px}
+.detail-product-placeholder{display:grid;place-items:center;color:#999;font-size:25px}
+.detail-product-card div:last-child{display:flex;flex-direction:column;gap:5px;min-width:0}
+.detail-product-card b{overflow-wrap:anywhere}.detail-product-card span{font-size:12px;color:#777}.detail-product-card strong{color:#9f1239}
+.cash-form-panel{padding:20px;margin-bottom:18px}.cash-form{display:grid;grid-template-columns:1fr 2fr 1fr auto;gap:12px;align-items:end}
+.cash-form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+.cash-form input{min-width:0;padding:11px;border:1px solid #ddd;border-radius:8px}
+@media(max-width:760px){.cash-form{grid-template-columns:1fr}.order-status-tabs{margin-left:-4px}.order-status-tabs button{padding:10px 12px}}
+
+
+
+/* UI/UX refinement: order filters remain vertically stacked, never horizontal-scroll. */
+.order-filter-panel{
+  display:flex;flex-direction:column;gap:14px;margin:0 0 20px;padding:16px;
+  background:var(--panel,#fff);border:1px solid var(--border,#e8e8ed);border-radius:16px;
+}
+.order-filter-fields{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+.order-filter-fields label,.analytics-range-fields label{display:flex;flex-direction:column;gap:6px;min-width:170px;font-size:12px;font-weight:650;color:var(--muted,#667085)}
+.order-filter-fields input,.analytics-range-fields input{min-height:42px}
+.order-search-field{flex:1;min-width:240px!important}
+.order-result-count{margin-left:auto;padding:0 4px 11px;color:var(--muted,#667085);font-size:12px}
+.order-status-tabs{
+  display:flex;flex-wrap:wrap;gap:8px;overflow:visible;white-space:normal;
+  width:100%;padding-top:12px;border-top:1px solid var(--border,#e8e8ed)
+}
+.order-status-tabs button{flex:0 1 auto;white-space:normal;min-height:40px}
+.analytics-range-panel{margin-bottom:18px}
+.analytics-range-fields{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+.analytics-range-fields button{min-height:42px}
+.analytics-grid{grid-template-columns:minmax(250px,.8fr) minmax(0,1.6fr)}
+.analytics-chart-panel{min-width:0}
+.sales-chart-scroll{width:100%;overflow-x:auto;overflow-y:hidden;padding:8px 4px 0}
+.professional-line-chart{display:block;width:100%;min-width:760px;height:auto;overflow:visible}
+.professional-line-chart .chart-point-value{font-size:11px;font-weight:700;fill:var(--text,#20232b)}
+.professional-line-chart .chart-point-percent{font-size:10px;font-weight:650;fill:var(--muted,#667085)}
+.professional-line-chart .chart-date-label{font-size:11px;font-weight:600;fill:var(--muted,#667085)}
+@media(max-width:760px){
+ .order-filter-fields{align-items:stretch;flex-direction:column}
+ .order-filter-fields label,.order-search-field{min-width:0!important;width:100%}
+ .order-result-count{margin-left:0;padding:0}
+ .order-status-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .order-status-tabs button{width:100%;justify-content:center}
+ .analytics-grid{grid-template-columns:1fr}
+ .analytics-range-fields{align-items:stretch;flex-direction:column}
+ .analytics-range-fields label{width:100%}
+}
+
+/* Aksi hapus pada Riwayat Tambahan Kas */
+.danger-button{border:1px solid #dc2626;background:#dc2626;color:#fff;border-radius:9px;padding:8px 12px;font-weight:600;cursor:pointer}.danger-button:hover{filter:brightness(.92)}

@@ -22,16 +22,3 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-
-# Environment variables (rahasia Supabase)
-.env
-.env.*
-!.env.example
-
-# Dependencies dan hasil build
-node_modules/
-dist/
-dist-ssr/
-
-# Folder repository lama/salinan
-richgirl-update/
